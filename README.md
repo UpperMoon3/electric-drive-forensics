@@ -18,7 +18,7 @@ Both archives are attached to the [latest release](../../releases/latest).
 
 | Archive | Size | Contents |
 |---|---|---|
-| `Electric_Drive_Forensics_Code_S1.zip` | 17 MB | simulator, residual generators, experiment drivers, analysis scripts, unit tests, calibration files, 2250 per-episode JSON reports, result tables and figures, draw.io sources, SHA-256 manifests |
+| `Electric_Drive_Forensics_Code_S1_revised.zip` | 17 MB | simulator, residual generators, experiment drivers, analysis scripts, unit tests, calibration files, 2250 per-episode JSON reports, result tables and figures, draw.io sources, SHA-256 manifests |
 | `Electric_Drive_Forensics_Data_S1.zip` | 338 MB | 2250 observation records (`observations/*.npz`), 2250 simulator-truth records (`truth/*.npz`), `evidence_manifest.json` |
 
 ## Reproducing
